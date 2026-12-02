@@ -1,0 +1,144 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "Biblioteca CloudTech",
+  "dateExported": "2026-12-02T12:10:14.988Z",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "req-0015-aa7d47da",
+      "colId": "col-biblioteca",
+      "containerId": "",
+      "name": "1 GET Página inicial",
+      "url": "{{baseUrl}}/",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0016-96d639b1",
+      "colId": "col-biblioteca",
+      "containerId": "",
+      "name": "2 GET Listar livros",
+      "url": "{{baseUrl}}/livros",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0017-7081f098",
+      "colId": "col-biblioteca",
+      "containerId": "",
+      "name": "3 POST Cadastrar livro",
+      "url": "{{baseUrl}}/livros/cadastrar",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"titulo\": \"Banco de Dados para Iniciantes\",\n  \"autor\": \"Maria Souza\",\n  \"editora\": \"EduTech\",\n  \"ano\": 2023,\n  \"categoria\": \"Informática\",\n  \"status\": \"Disponível\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "req-0018-2b690b9a",
+      "colId": "col-biblioteca",
+      "containerId": "",
+      "name": "4 GET Livro por ID",
+      "url": "{{baseUrl}}/livros/3",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0019-8ce669ae",
+      "colId": "col-biblioteca",
+      "containerId": "",
+      "name": "5 PUT Alterar livro",
+      "url": "{{baseUrl}}/livros/alterar/3",
+      "method": "PUT",
+      "sortNum": 50000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"titulo\": \"Banco de Dados Essencial\",\n  \"autor\": \"Maria Souza\",\n  \"editora\": \"EduTech\",\n  \"ano\": 2024,\n  \"categoria\": \"Banco de Dados\",\n  \"status\": \"Emprestado\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "req-0020-a60fc603",
+      "colId": "col-biblioteca",
+      "containerId": "",
+      "name": "6 GET ID inexistente (404)",
+      "url": "{{baseUrl}}/livros/999",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0021-7a19f6a1",
+      "colId": "col-biblioteca",
+      "containerId": "",
+      "name": "7 GET Documentação",
+      "url": "{{baseUrl}}/documentacao",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0022-c5977633",
+      "colId": "col-biblioteca",
+      "containerId": "",
+      "name": "8 DELETE Remover livro",
+      "url": "{{baseUrl}}/livros/3",
+      "method": "DELETE",
+      "sortNum": 80000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    }
+  ],
+  "settings": {
+    "envId": "col-biblioteca-env"
+  }
+}
